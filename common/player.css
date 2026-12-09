@@ -1,0 +1,30 @@
+/* 2 本の動画で共通の見た目。--ground 地 / --main 青緑 / --second 文字 / --accent 黄 */
+html, body { margin: 0; height: 100%; background: #071822; overflow: hidden; font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif }
+#view { position: absolute; left: 0; right: 0; top: 0; bottom: 104px; overflow: hidden }
+#stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; transform-origin: 0 0; cursor: pointer;
+  --ground:#0E2A3B; --main:#2C8C99; --second:#F2EFE6; --accent:#F2B33D; color: var(--second);
+  --sky:color-mix(in srgb, var(--ground) 86%, var(--main)); --soil:color-mix(in srgb, var(--ground) 74%, var(--accent)); --soil2:color-mix(in srgb, var(--ground) 86%, var(--accent));
+  --wall:color-mix(in srgb, var(--second) 22%, var(--ground)); --room:color-mix(in srgb, var(--main) 22%, var(--ground)); --steel:color-mix(in srgb, var(--second) 45%, var(--ground));
+  --pipe:color-mix(in srgb, var(--second) 16%, var(--soil)); --leaf:color-mix(in srgb, var(--main) 50%, var(--ground)); --lit:color-mix(in srgb, var(--accent) 45%, var(--room));
+  --scrim:color-mix(in srgb, var(--ground) 88%, transparent) }
+.scene { position: absolute; inset: 0; display: none }
+.err { position: absolute; left: 80px; top: 80px; font-size: 40px; color: var(--accent) }
+
+.ground { position: absolute; inset: 0; background: var(--ground) }
+.cam { position: absolute; left: 0; top: 0; width: 6400px; height: 1080px; transform-origin: 0 0 }
+.art { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible }
+.vignette { position: absolute; inset: 0; background: radial-gradient(90% 80% at 50% 45%, transparent 62%, color-mix(in srgb, var(--ground) 70%, transparent)) }
+.words { position: absolute; margin: 0; display: flex; flex-direction: column; gap: 14px } .words > * { margin: 0 }
+.cap { left: 72px; bottom: 60px; max-width: 1240px; padding: 28px 38px; border-radius: 18px; background: var(--scrim) }
+.line { font-size: 60px; line-height: 1.2; font-weight: 700 } .sub { font-size: 34px; line-height: 1.55 }
+.note { display: block; margin-top: 12px; font-size: 28px; line-height: 1.5; color: var(--accent) }
+
+/* 再生の操作（舞台の外） */
+.bar { position: fixed; left: 0; right: 0; bottom: 0; height: 104px; box-sizing: border-box; padding: 8px 16px; background: #06131b; color: #F2EFE6; display: flex; flex-direction: column; gap: 8px; font-size: 14px }
+.bar-row { display: flex; align-items: center; gap: 10px }
+.bar button, .bar a.home { background: #12303f; color: #F2EFE6; border: 1px solid #2C8C99; border-radius: 6px; padding: 5px 10px; font-size: 14px; cursor: pointer; white-space: nowrap; text-decoration: none }
+.bar button.on { background: #F2B33D; color: #0E2A3B; border-color: #F2B33D; font-weight: 700 }
+.bar input[type=range] { flex: 1; accent-color: #F2B33D }
+#chips { overflow-x: auto }
+.bar label { white-space: nowrap }
+#time { min-width: 220px; font-variant-numeric: tabular-nums }

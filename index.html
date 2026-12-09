@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>インターネットのしくみ 動画集</title>
+<style>
+  :root { --ground:#0E2A3B; --main:#2C8C99; --second:#F2EFE6; --accent:#F2B33D }
+  body { margin: 0; background: #071822; color: var(--second); font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.7 }
+  main { max-width: 1040px; margin: 0 auto; padding: 48px 24px 64px }
+  h1 { margin: 0 0 8px; font-size: 32px } .lead { margin: 0 0 36px; opacity: .85 }
+  .films { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px }
+  .film { display: block; border-radius: 14px; overflow: hidden; background: var(--ground); border: 2px solid color-mix(in srgb, var(--main) 60%, var(--ground)); color: inherit; text-decoration: none }
+  .film:hover, .film:focus-visible { border-color: var(--accent) }
+  .film img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; background: #0a2230 }
+  .film div { padding: 16px 20px 20px }
+  .film h2 { margin: 0 0 4px; font-size: 22px } .film .len { color: var(--accent); font-size: 14px; font-weight: 700 }
+  .film p { margin: 6px 0 0; font-size: 15px; opacity: .9 }
+  h3 { margin: 44px 0 8px; font-size: 18px }
+  ul { margin: 0; padding-left: 1.2em; font-size: 14px; opacity: .9 } li { margin: 2px 0 }
+  kbd { padding: 0 6px; border: 1px solid color-mix(in srgb, var(--second) 40%, transparent); border-radius: 4px; font-size: 13px }
+  a { color: var(--accent) }
+</style>
+</head>
+<body>
+<main>
+  <h1>インターネットのしくみ 動画集</h1>
+  <p class="lead">Web ページを開いてから画面が出るまでに、データがどこを通り、そこで何が起きているかを見る動画です。1 → 2 の順に見てください。</p>
+
+  <div class="films">
+    <a class="film" href="film-1-data-journey/">
+      <img src="film-1-data-journey/thumbnail.jpg" alt="家からデータセンターまでの断面図">
+      <div>
+        <h2>1. データが通る道</h2><span class="len">約 1 分 30 秒・13 場面</span>
+        <p>パソコン → Wi-Fi → 光回線 → 通信会社 → データセンター → 戻って画面を描くまで。約 0.08 秒の旅を、経過時間つきで追います。</p>
+      </div>
+    </a>
+    <a class="film" href="film-2-network-zoom/">
+      <img src="film-2-network-zoom/thumbnail.jpg" alt="同じ断面図の一部を拡大した窓">
+      <div>
+        <h2>2. 通る道の上で、何が起きているか</h2><span class="len">約 1 分 20 秒</span>
+        <p>1 本目と同じ道を場所ごとに拡大して、URL と DNS、パケット、道を選ぶしくみ、暗号化を見ます。</p>
+      </div>
+    </a>
+  </div>
+
+  <h3>操作</h3>
+  <ul>
+    <li>再生・一時停止：<kbd>スペース</kbd> か画面をクリック。場面の終わりで止まります（下の「場面ごとに止める」で切り替え）</li>
+    <li>前後の場面：<kbd>←</kbd> <kbd>→</kbd>、または下の場面ボタン</li>
+    <li>全画面：<kbd>F</kbd></li>
+  </ul>
+
+  <h3>写真の出典（Wikimedia Commons。表示用に縮小）</h3>
+  <ul>
+    <li>Wi-Fi ルーター：<a href="https://commons.wikimedia.org/wiki/File:ELECOM_WRC-300FEBK_WPS_WiFi_router.jpg">Syced</a> / <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0</a></li>
+    <li>壁の光回線の機器：<a href="https://commons.wikimedia.org/wiki/File:Bflets_onu_forntteasthyperfamily_onuonly.jpg">E3uematsu</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja">CC BY-SA 3.0</a></li>
+    <li>電話局の建物：<a href="https://commons.wikimedia.org/wiki/File:NTT_Misugi_Telephone_Exchange_Building_20100221.jpg">Xjm91587</a> / パブリックドメイン</li>
+    <li>光ファイバーの束：<a href="https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-01ASD.jpg">Asurnipal</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a></li>
+    <li>データセンターのラック：<a href="https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg">Carl Lender</a> / <a href="https://creativecommons.org/licenses/by/2.0/deed.ja">CC BY 2.0</a></li>
+  </ul>
+  <h3>注意</h3>
+  <ul>
+    <li>動画の中の時間（ms）は目安です。家の回線・通信会社・サーバーの場所で変わります。</li>
+    <li>動画は AI の支援を受けて作成しました。</li>
+  </ul>
+</main>
+</body>
+</html>

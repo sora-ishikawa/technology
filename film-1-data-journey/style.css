@@ -1,0 +1,12 @@
+/* 1 本目だけで使う見た目。共通部分は ../common/player.css */
+/* 左上の写真 */
+.photo { position: absolute; left: 64px; top: 56px; width: 500px; padding: 14px; box-sizing: border-box; border-radius: 16px; background: var(--scrim); display: flex; flex-direction: column; gap: 10px }
+.photo > p { margin: 0 } .photo-k { font-size: 26px; font-weight: 700; color: var(--accent) }
+.photo-img { width: 100%; border-radius: 10px; background-size: cover; background-position: center }
+.photo-c { font-size: 17px; line-height: 1.35; opacity: .75 }
+/* 寄り道の札 */
+.aside-tag { position: absolute; right: 64px; top: 56px; padding: 16px 28px; border-radius: 14px; background: var(--scrim); font-size: 28px; font-weight: 700; color: var(--accent) }
+/* 右上の経過時間と、いま何で運んでいるか */
+.hud { position: absolute; right: 64px; top: 56px; padding: 22px 30px; border-radius: 16px; background: var(--scrim); display: flex; flex-direction: column; gap: 10px; align-items: flex-end }
+.hud-k { margin: 0; font-size: 26px; opacity: .85 } .hud-ms { margin: 0; font-size: 88px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: var(--accent) }
+.leg { display: flex; gap: 12px; font-size: 28px } .leg span { padding: 4px 16px; border-radius: 999px; border: 2px solid var(--steel) }

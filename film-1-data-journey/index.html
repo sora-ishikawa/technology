@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>1. データが通る道（画面が出るまで約 0.08 秒）</title>
+<link rel="stylesheet" href="../common/player.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="view"><div id="stage"></div></div>
+<div class="bar">
+  <div class="bar-row" id="chips"></div>
+  <div class="bar-row">
+    <a class="home" href="../">← 一覧</a>
+    <button id="prev" title="前の場面（←）">◀◀</button>
+    <button id="play" title="再生・一時停止（スペース、舞台をクリック）">▶ 再生</button>
+    <button id="next" title="次の場面（→）">▶▶</button>
+    <input id="seek" type="range" min="0" value="0">
+    <span id="time"></span>
+    <label><input id="stop-each" type="checkbox" checked> 場面ごとに止める</label>
+  </div>
+</div>
+<script src="../common/player.js"></script>
+<script src="../common/world-cross-section.js"></script>
+<script src="aside-board.js"></script>
+<script src="camera-shot.js"></script>
+<script src="scenes-1-home-to-carrier.js"></script>
+<script src="scenes-2-asides.js"></script>
+<script src="scenes-3-carrier-to-screen.js"></script>
+</body>
+</html>
