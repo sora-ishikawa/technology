@@ -1,0 +1,39 @@
+/* 3 本目だけで使う見た目。左にスマホ、右上に通る道、右下に中身のカード */
+.cap3 { position: absolute; left: 640px; top: 44px; max-width: 840px; margin: 0; display: flex; flex-direction: column; gap: 8px }
+.cap3 > * { margin: 0 }
+.cap3 .line { font-size: 48px } .cap3 .sub { font-size: 30px; opacity: .9 }
+
+.hud { position: absolute; right: 48px; top: 40px; padding: 16px 26px; border-radius: 16px; background: var(--scrim); text-align: right }
+.hud p { margin: 0 } .hud-k { font-size: 22px; opacity: .8 } .hud-ms { font-size: 72px; font-weight: 700; line-height: 1.05; font-variant-numeric: tabular-nums; color: var(--accent) }
+
+/* 通る道の札：中心が (left, top) */
+.tag { position: absolute; transform: translate(-50%, -50%); width: max-content; padding: 6px 20px; border-radius: 999px; background: var(--ground); border: 3px solid var(--steel); font-size: 26px; font-weight: 700; transition: none }
+.tag.on { border-color: var(--accent); color: var(--accent) }
+
+/* 中身のカード（リクエスト・返事など） */
+.card { position: absolute; left: 640px; top: 488px; width: 1220px; height: 540px; box-sizing: border-box; padding: 26px 34px; border-radius: 18px; background: color-mix(in srgb, var(--ground) 92%, var(--main)); border: 3px solid color-mix(in srgb, var(--main) 70%, var(--ground)) }
+.card-k { margin: 0 0 16px; font-size: 26px; font-weight: 700; color: var(--accent) }
+.code { margin: 0; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 30px; line-height: 1.5; white-space: pre }
+.code .row { display: block }
+.ann { font-family: system-ui, -apple-system, "Hiragino Sans", sans-serif; font-size: 26px; font-weight: 700; color: var(--accent); margin-left: 22px }
+.dim { opacity: .5 }
+.hl { background: color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 6px; padding: 0 4px }
+
+/* スマホ */
+.phone { position: absolute; left: 90px; top: 60px; width: 440px; height: 930px; box-sizing: border-box; border-radius: 60px; background: #0a0f14; border: 4px solid var(--steel); padding: 18px }
+.scr { position: relative; width: 100%; height: 100%; border-radius: 44px; overflow: hidden; background: #FAF7F0; color: #1d2328; font-size: 22px }
+.scr-bar { margin: 0; height: 44px; padding: 10px 30px 0; box-sizing: border-box; font-size: 18px; font-weight: 700 }
+.scr-head { height: 76px; display: flex; align-items: center; justify-content: center; background: #C8402F; color: #fff; font-size: 28px; font-weight: 700 }
+.scr-body { position: absolute; left: 0; right: 0; top: 120px; bottom: 96px; padding: 18px; box-sizing: border-box }
+.scr-tabs { position: absolute; left: 0; right: 0; bottom: 0; height: 96px; display: flex; border-top: 2px solid #e2ddd2; background: #fff }
+.scr-tabs span { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 700; color: #6b6f73 }
+.scr-tabs span.on { color: #C8402F }
+.tile { display: inline-flex; align-items: flex-end; width: 170px; height: 150px; margin: 0 12px 14px 0; padding: 12px; box-sizing: border-box; border-radius: 14px; background: #F2B33D; font-weight: 700 }
+.tile:nth-child(2n) { margin-right: 0 } .tile.b { background: #E9DFC9 }
+.banner { height: 160px; margin-bottom: 16px; border-radius: 16px; background: #C8402F; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700 }
+.spin { position: absolute; left: 50%; top: 40%; width: 64px; height: 64px; margin: -32px; border-radius: 50%; border: 8px solid #e2ddd2; border-top-color: #C8402F }
+.ord { padding: 16px 18px; margin-bottom: 14px; border-radius: 14px; background: #fff; border: 2px solid #e2ddd2 }
+.ord p { margin: 0 } .ord-m { font-size: 18px; color: #6b6f73 } .ord-i { font-size: 24px; font-weight: 700; margin-top: 4px }
+.ord-t { display: flex; justify-content: flex-end; font-size: 26px; font-weight: 700; color: #C8402F }
+.ord .hl { background: #F2B33D; color: #1d2328 }
+.tap { position: absolute; width: 90px; height: 90px; margin: -45px; border-radius: 50%; border: 6px solid #C8402F; pointer-events: none }

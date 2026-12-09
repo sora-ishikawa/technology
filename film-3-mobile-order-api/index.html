@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>3. スマホで注文履歴を開く</title>
+<link rel="stylesheet" href="../common/player.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><a href="../">← 一覧</a></div>
+<div id="view"><div id="stage"></div></div>
+<div class="bar">
+  <div class="bar-row" id="chips"></div>
+  <div class="bar-row">
+    <button id="prev" title="前の場面（←）">◀◀</button>
+    <button id="play" title="再生・一時停止（スペース、舞台をクリック）">▶ 再生</button>
+    <button id="next" title="次の場面（→）">▶▶</button>
+    <input id="seek" type="range" min="0" value="0">
+    <span id="time"></span>
+    <label><input id="stop-each" type="checkbox" checked> 場面ごとに止める</label>
+  </div>
+</div>
+<script src="../common/player.js"></script>
+<script src="order-stage.js"></script>
+<script src="scenes-1-tap-to-send.js"></script>
+<script src="scenes-2-server-to-screen.js"></script>
+</body>
+</html>
