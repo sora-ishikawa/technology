@@ -1,4 +1,4 @@
-/* 3 本目だけで使う見た目。左にスマホ、右上に通る道、右下に中身のカード */
+/* 3・4 本目（スマホと API）で共通の見た目。左にスマホ、右上に通る道、右下に中身のカード */
 .cap3 { position: absolute; left: 640px; top: 44px; max-width: 840px; margin: 0; display: flex; flex-direction: column; gap: 8px }
 .cap3 > * { margin: 0 }
 .cap3 .line { font-size: 48px } .cap3 .sub { font-size: 30px; opacity: .9 }
